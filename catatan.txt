@@ -1,0 +1,8 @@
+1. Download chromedriver sesuai dengan versi browser Chrome dan device kita.
+2. Buat folder "tokopedia". Extract file chromedriver.zip, lalu pindahkan file "chromedriver.exe" di dalam folder "tokopedia".
+3. Buka Command Prompt, lalu masuk ke direktori "tokopedia".
+4. Membuat Virtual Environment. Membuat virtual environment akan membantu memisahkan dependensi proyek ini dari proyek lain. ketik "python -m venv myenv" pada command prompt, lalu klik enter. Tunggu hingga selesai.
+5. Mengaktifkan virtual environment. ketik "myenv\Scripts\activate" pada command prompt, lalu klik enter.
+6. Install library yang diperlukan (Selenium, openpyxl dan Pandas). ketik "pip install selenium openpyxl pandas" pada command prompt, lalu klik enter. Tunggu hingga selesai.
+7. Buat file "review.py" dalam folder "tokopedia", lalu copy paste kode yang diberikan. Lalu save (ctrl + s).
+8. Jalankan kode. Buka command prompt yang tadi, Ketik "py review.py" lalu enter. Tunggu hingga selesai.
